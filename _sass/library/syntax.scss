@@ -15,7 +15,8 @@ p > code {
     background-color: #eee;
     padding: 2px 4px;
     border-radius: 6px;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 .highlight {
